@@ -1,0 +1,37 @@
+/*
+在线学习系统数据库初始化完成确认
+=====================================
+
+数据库名称: learning_system
+字符集: utf8mb4
+排序规则: utf8mb4_unicode_ci
+
+已创建的表:
+1. user - 用户表
+2. course_category - 课程分类表
+3. course - 课程表
+4. course_chapter - 课程章节表
+5. course_lesson - 课时表
+6. user_course_progress - 用户课程进度表
+7. lesson_study_record - 课时学习记录表
+8. course_review - 课程评价表
+9. course_note - 课程笔记表
+10. course_question - 课程问题表
+11. question_answer - 问答回答表
+12. video_play_record - 视频播放记录表
+13. video_upload_record - 视频上传记录表
+
+初始化数据:
+- 5个课程分类
+- 4个测试用户 (admin, teacher1, student1, student2)
+- 3门测试课程
+- 相关的章节、课时、学习记录等数据
+
+测试账户:
+用户名: admin     密码: 123456  角色: 管理员
+用户名: teacher1  密码: 123456  角色: 教师
+用户名: student1  密码: 123456  角色: 学生
+用户名: student2  密码: 123456  角色: 学生
+
+数据库已准备就绪，可以正常使用！
+*/
